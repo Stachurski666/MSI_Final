@@ -1,0 +1,4 @@
+class,support,correct,recall,most_common_error,most_common_error_count
+HomeWin,120215,70679,0.5879382772532545,Draw,30292
+Draw,55780,20256,0.36314091072068844,AwayWin,17950
+AwayWin,69360,39534,0.5699826989619378,Draw,18787
